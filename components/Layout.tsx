@@ -52,20 +52,13 @@ export const Layout: React.FC<LayoutProps> = ({ children, user, onLogout }) => {
     navigate('/');
   };
 
-  const Logo = ({ className, idSuffix = "" }: { className?: string, idSuffix?: string }) => (
+  const Logo = ({ className }: { className?: string }) => (
     <svg className={className} viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect width="40" height="40" rx="12" fill={`url(#grad-logo-${idSuffix})`}/>
-      <path d="M12 13L20 21L28 13" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-      <path d="M20 21V29" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-      <circle cx="12" cy="13" r="2" fill="white" fillOpacity="0.8"/>
-      <circle cx="28" cy="13" r="2" fill="white" fillOpacity="0.8"/>
-      <circle cx="20" cy="29" r="2" fill="white" fillOpacity="0.8"/>
-      <defs>
-        <linearGradient id={`grad-logo-${idSuffix}`} x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#EA580C"/> {/* Orange 600 */}
-          <stop offset="1" stopColor="#C2410C"/> {/* Orange 700 */}
-        </linearGradient>
-      </defs>
+      <path d="M20 5L33 12.5V27.5L20 35L7 27.5V12.5L20 5Z" fill="#EA580C" />
+      <path d="M20 20L33 12.5" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+      <path d="M20 20L7 12.5" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+      <path d="M20 20V35" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+      <circle cx="20" cy="20" r="3" fill="white"/>
     </svg>
   );
 
@@ -74,7 +67,7 @@ export const Layout: React.FC<LayoutProps> = ({ children, user, onLogout }) => {
       {/* Mobile Header */}
       <div className="md:hidden bg-white text-slate-900 p-4 flex justify-between items-center z-50 relative shadow-sm border-b border-slate-100">
         <div className="flex items-center gap-3">
-            <Logo className="w-8 h-8" idSuffix="mobile" />
+            <Logo className="w-8 h-8" />
             <span className="font-bold text-xl tracking-tight text-slate-900">YUKT</span>
         </div>
         <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="text-slate-500 hover:text-slate-900 transition-colors">
@@ -92,7 +85,7 @@ export const Layout: React.FC<LayoutProps> = ({ children, user, onLogout }) => {
         {/* Brand Area */}
         <div className="p-8 pb-6">
           <Link to="/" className="flex items-center gap-3 group">
-            <Logo className="w-10 h-10 shadow-lg shadow-orange-500/20 group-hover:scale-105 transition-transform duration-300" idSuffix="sidebar" />
+            <Logo className="w-10 h-10 shadow-lg shadow-orange-500/20 group-hover:scale-105 transition-transform duration-300" />
             <div>
               <h1 className="text-2xl font-bold text-slate-900 tracking-tight leading-none">YUKT</h1>
             </div>

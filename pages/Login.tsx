@@ -19,18 +19,11 @@ export const Login: React.FC<LoginProps> = ({ onLogin }) => {
 
   const Logo = ({ className }: { className?: string }) => (
     <svg className={className} viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect width="40" height="40" rx="12" fill="url(#grad-logo-login)"/>
-      <path d="M12 13L20 21L28 13" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-      <path d="M20 21V29" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-      <circle cx="12" cy="13" r="2" fill="white" fillOpacity="0.8"/>
-      <circle cx="28" cy="13" r="2" fill="white" fillOpacity="0.8"/>
-      <circle cx="20" cy="29" r="2" fill="white" fillOpacity="0.8"/>
-      <defs>
-        <linearGradient id="grad-logo-login" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#EA580C"/>
-          <stop offset="1" stopColor="#C2410C"/>
-        </linearGradient>
-      </defs>
+      <path d="M20 5L33 12.5V27.5L20 35L7 27.5V12.5L20 5Z" fill="#EA580C" />
+      <path d="M20 20L33 12.5" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+      <path d="M20 20L7 12.5" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+      <path d="M20 20V35" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+      <circle cx="20" cy="20" r="3" fill="white"/>
     </svg>
   );
 
